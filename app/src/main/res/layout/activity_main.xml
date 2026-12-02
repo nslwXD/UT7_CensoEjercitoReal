@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Título -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="El Censo del Ejército Real"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Consola de mando de Gondor y Rohan"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Nombre del batallón -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nombre del batallón"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etNombreBatallon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Ej: Jinetes de Rohan"
+            android:inputType="text"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Efectivos -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Número de efectivos"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etSoldados"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Ej: 6000"
+            android:inputType="number"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Botones CRUD -->
+        <Button
+            android:id="@+id/btnAltaBatallon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Alta / Actualizar batallón" />
+
+        <Button
+            android:id="@+id/btnBajaBatallon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Dar de baja batallón" />
+
+        <Button
+            android:id="@+id/btnConsultarBatallones"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pasar revista"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Listado -->
+        <TextView
+            android:id="@+id/tvListadoBatallones"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pulsa Pasar revista para ver el censo"
+            android:fontFamily="monospace"
+            android:textSize="14sp" />
+
+    </LinearLayout>
+</ScrollView>
